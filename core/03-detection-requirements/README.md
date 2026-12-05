@@ -149,7 +149,7 @@ By the end of this module, learners should be able to:
 - Closing telemetry gaps (Module 02)
 - Detection design (Module 04)
 
-### 6. Prioritization
+### [6. Prioritization](06-prioritization.md)
 
 **Learning Objectives**
 
@@ -232,4 +232,6 @@ N/A
 
 ## AI Assistance
 
-Research
+Research.
+
+Lesson 6 (Prioritization): Edited and reviewed with AI assistance (Claude and ChatGPT), with spelling and grammar checked using Superhuman Go. All technical claims, examples, and references were reviewed and verified by the author.
