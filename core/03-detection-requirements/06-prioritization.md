@@ -1,6 +1,7 @@
 # Prioritization
 
 ## Overview
+
 Earlier lessons in this module produce candidate requirements and the context to judge them: threat relevance from Lesson 3, asset criticality, exposure, and vulnerability state from Lesson 4, and telemetry feasibility from Lesson 5. A detection team rarely has the capacity to build every requirement at once, so it needs a way to decide which to build first. This lesson covers that decision.
 
 Prioritization is a judgment made with incomplete information, and the goal is a priority that is defensible rather than precise: one that another engineer could reach from the same evidence, and that the team can revisit when the evidence changes. Scoring models and ranking methods help, but each has failure modes. The most common errors come from letting one input outweigh the rest, such as a high CVSS score, a threat in the news, or the requirement that is easiest to build.
@@ -8,6 +9,7 @@ Prioritization is a judgment made with incomplete information, and the goal is a
 This lesson also covers a decision that comes before ranking: whether detection is the right investment at all, or whether a preventive control or documented risk acceptance is the better answer. It ends with how to explain priority decisions to stakeholders in terms of the risk they reduce rather than the number of detections built.
 
 ## Core Content
+
 ### Prioritization inputs
 
 A requirement's priority answers two questions: how much risk it could reduce if it were implemented and operated effectively, and what it would cost to build and maintain. Most prioritization errors come from answering only one of them. A requirement that addresses a large risk but cannot be built with the available telemetry needs different handling from one that addresses a moderate risk and could be built this week, and a ranking that ignores either side directs the team's effort to the wrong place.
@@ -147,7 +149,6 @@ The requirements that are not being built matter to stakeholders as much as thos
 
 A detection requirement that has been built improves the chance of noticing a behavior and responding to it, provided its telemetry is available and reliable, and its alerts are monitored. It does not prevent the behavior, and its value depends on the response behind it. Describing a detection as protection invites leadership to treat the risk as solved and to deprioritize the remediation or preventive control that would actually remove it.
 
-
 ## Examples
 
 The organization, systems, and requirements in these examples are invented for illustration.
@@ -211,6 +212,7 @@ Detection and vulnerability management teams often prioritize the same risks wit
 The measure of a prioritization process is whether the team worked on the right things, not how many detections it built. Look back periodically. When incidents or near misses occur, check where the behaviors involved were ranked, and whether a high-tier requirement for them was waiting. Track how long high-tier requirements wait before work starts, how long requirements stay blocked on dependencies, and what share of capacity goes to unplanned work. Requirements that stay blocked for a long time often point to a recurring dependency, such as a telemetry gap, that is worth investing in directly. If behaviors that were ranked low repeatedly appear in incidents, review whether the criteria made good use of the threat evidence, exposure, and impact that were known at the time.
 
 ## References
+
 - [Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog), Cybersecurity and Infrastructure Security Agency, n.d. Retrieved 2026-12-05.
 - [Stakeholder-Specific Vulnerability Categorization Guide](https://www.cisa.gov/sites/default/files/publications/cisa-ssvc-guide%20508c.pdf), Cybersecurity and Infrastructure Security Agency, n.d. Retrieved 2026-12-05.
 - [Common Vulnerability Scoring System, Version 4.0: User Guide](https://www.first.org/cvss/v4.0/user-guide), Forum of Incident Response and Security Teams, 2025.
