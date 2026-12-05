@@ -149,7 +149,7 @@ By the end of this module, learners should be able to:
 - Closing telemetry gaps (Module 02)
 - Detection design (Module 04)
 
-### [6. Prioritization](06-prioritization.md) 
+### [6. Prioritization](06-prioritization.md)
 
 **Learning Objectives**
 
